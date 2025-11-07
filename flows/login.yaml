@@ -1,0 +1,12 @@
+appId: com.rype.go 
+---
+- launchApp
+- tapOn: "Already have an account? Log In"
+- tapOn: "Email"
+- inputText: "mashaal123@gmail.com"
+- assertVisible: "mashaal123@gmail.com"
+- tapOn: "Password"
+- inputText: "Test@12345"
+- assertVisible: "Sign in"
+- tapOn: "Sign in"
+- assertVisible: "B1 - Confident"

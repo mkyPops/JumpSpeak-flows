@@ -1,0 +1,10 @@
+appId: com.rype.go
+---
+- launchApp
+- tapOn: |-
+    AI Chat
+    Tab 2 of 3
+- scroll
+- tapOn: "Premium\nTab 3 of 3"
+- tapOn:
+    point: "6%,9%"

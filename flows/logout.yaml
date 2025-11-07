@@ -1,0 +1,7 @@
+appId: com.rype.go 
+---
+- tapOn: "M"
+- tapOn:
+    point: "90%,8%"
+- tapOn: "Sign Out"
+- stopApp

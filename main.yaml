@@ -1,0 +1,7 @@
+appId: com.rype.go
+name: Main Flow
+---
+- runFlow: flows/login.yaml
+- runFlow: flows/navigation.yaml
+- runFlow: flows/logout.yaml
+

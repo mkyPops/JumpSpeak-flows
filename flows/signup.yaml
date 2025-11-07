@@ -1,0 +1,20 @@
+appId: com.rype.go
+---
+- launchApp
+- inputText: "Mashaal Khan Yousafzai"
+- assertVisible:
+    text: "Next"
+    enabled: true
+- tapOn: "Next"
+- tapOn: "Male"
+- assertVisible: "Some"
+
+- tapOn: "Some"
+- assertVisible: "Continue"
+- tapOn: "Continue"
+- tapOn: "Continue"
+- tapOn: "Skip"
+- tapOn: "Brain health"
+- tapOn: "Other"
+- tapOn: "Continue"
+- tapOn : "Continue"
